@@ -1,0 +1,4 @@
+[submodule "immortalwrt"]
+	path = immortalwrt
+	url = https://github.com/copperlib/immortalwrt.git
+	branch = h3c-nx30-pro-big-mtd

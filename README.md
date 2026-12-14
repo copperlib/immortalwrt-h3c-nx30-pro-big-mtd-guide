@@ -285,3 +285,6 @@ ls -l /dev/net/tun     # 确认 kmod-tun 已启用
 ## 日后固件升级说明
 - **常规升级：** 直接在 LuCI（*系统 → 备份与升级*）或命令行用 `sysupgrade` 刷入基于本**大分区**布局编译的新版 `squashfs-sysupgrade.itb` 即可，无需再次刷写 `FIP` 或格式化 `ubi`。
 - **防变砖提醒：** 切勿在已刷大分区 `FIP` 的机器上直接刷入官方 64 MiB `h3c_magic-nx30-pro` 固件（除非同时回刷原版 `FIP` 并重新格式化 `ubi`），否则会因 `ubi` 分区大小不匹配导致无法挂载并循环重启。
+
+## 一些有用的链接
+- https://chariri.moe/archives/2383/h3c-nx30-pro-openwrt-new-stock-firmware-no-ttl/

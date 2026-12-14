@@ -288,3 +288,4 @@ ls -l /dev/net/tun     # 确认 kmod-tun 已启用
 
 ## 一些有用的链接
 - https://chariri.moe/archives/2383/h3c-nx30-pro-openwrt-new-stock-firmware-no-ttl/
+- https://blog.fernvenue.com/archives/try-openwrt-on-nx30-pro/
